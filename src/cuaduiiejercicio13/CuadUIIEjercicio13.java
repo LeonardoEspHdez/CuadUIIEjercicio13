@@ -14,7 +14,13 @@ public class CuadUIIEjercicio13 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        Car car1 = new Car("Audi R8",2025);
+        
+        car1.encender();
+        car1.acelerar(150);
+        car1.frenar(30);
+        car1.frenar(30);
+        car1.imprimirEstado();
     }
     
 }
